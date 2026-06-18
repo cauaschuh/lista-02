@@ -2,10 +2,11 @@ public class Menu
 {
     public static void ExibirMenuPrincipal()
     {
-        int opcao;
-        do
+        int opcao = -1;
+        while (opcao != 0)
         {
-            Console.WriteLine("===== MENNU PRINCIPAL =====");
+            Console.Clear();
+            Console.WriteLine("===== MENU PRINCIPAL =====");
             Console.WriteLine("1 - Verificação de idade para entrada em evento");
             Console.WriteLine("2 - Situação final do estudante");
             Console.WriteLine("3 - Classificação de temperatura ambiente");
@@ -27,14 +28,106 @@ public class Menu
             Console.WriteLine("19 - Simulação de movimentação de caixa");
             Console.WriteLine("20 - Controle simples de estoque");
             Console.WriteLine("0 - Sair");
-            Console.WriteLine("Escolha uma opção:");
+            Console.Write("Escolha uma opção: ");
 
-            opcao = int.Parse(ConsoleReadline()!);
-         
-         if (opcao == 1)
+            opcao = Convert.ToInt32(Console.ReadLine());
+            Console.Clear();
+
+            if (opcao == 0)
             {
-                AtividadesCondicionais.Atividades01();
+                Console.WriteLine("Encerrando o programa. Até mais!");
             }
-        }while (opcao != 0);
+            else if (opcao == 1)
+            {
+                AtividadesCondicionais.Atividade01();
+            }
+            else if (opcao == 2)
+            {
+                AtividadesCondicionais.Atividade02();
+            }
+            else if (opcao == 3)
+            {
+                AtividadesCondicionais.Atividade03();
+            }
+            else if (opcao == 4)
+            {
+                AtividadesCondicionais.Atividade04();
+            }
+            else if (opcao == 5)
+            {
+                AtividadesCondicionais.Atividade05();
+            }
+            else if (opcao == 6)
+            {
+                AtividadesCondicionais.Atividade06();
+            }
+            else if (opcao == 7)
+            {
+                AtividadesCondicionais.Atividade07();
+            }
+            else if (opcao == 8)
+            {
+                AtividadesCondicionais.Atividade08();
+            }
+            else if (opcao == 9)
+            {
+                AtividadesCondicionais.Atividade09();
+            }
+            else if (opcao == 10)
+            {
+                AtividadesCondicionais.Atividade10();
+            }
+            else if (opcao == 11)
+            {
+                AtividadesRepeticao.Atividade11();
+            }
+            else if (opcao == 12)
+            {
+                AtividadesRepeticao.Atividade12();
+            }
+            else if (opcao == 13)
+            {
+                AtividadesRepeticao.Atividade13();
+            }
+            else if (opcao == 14)
+            {
+                AtividadesRepeticao.Atividade14();
+            }
+            else if (opcao == 15)
+            {
+                AtividadesRepeticao.Atividade15();
+            }
+            else if (opcao == 16)
+            {
+                AtividadesRepeticao.Atividade16();
+            }
+            else if (opcao == 17)
+            {
+                AtividadesRepeticao.Atividade17();
+            }
+            else if (opcao == 18)
+            {
+                AtividadesRepeticao.Atividade18();
+            }
+            else if (opcao == 19)
+            {
+                AtividadesSistemas.Atividade19();
+            }
+            else if (opcao == 20)
+            {
+                AtividadesSistemas.Atividade20();
+            }
+            else
+            {
+                Console.WriteLine("Opção inválida. Por favor, escolha uma opção válida.");
+            }
+
+            if (opcao != 0)
+            {
+                Console.WriteLine();
+                Console.WriteLine("Pressione qualquer tecla para voltar ao menu...");
+                Console.ReadKey();
+            }
+        }
     }
 }
