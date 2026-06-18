@@ -115,5 +115,5 @@ public class AtividadesSistemas
                 Console.WriteLine("Operação inválida.");
             }
         }
-    }    
+    }
 }

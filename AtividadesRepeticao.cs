@@ -2,7 +2,7 @@ public class AtividadesRepeticao
 {
     public static void Atividade11()
     {
-        
+
         Console.WriteLine("Informe o número final da contagem:");
 
         int numeroFinal = Convert.ToInt32(Console.ReadLine());
@@ -16,7 +16,7 @@ public class AtividadesRepeticao
 
     public static void Atividade12()
     {
-        
+
         Console.WriteLine("Informe o número inicial da contagem regressiva:");
 
         int numero = Convert.ToInt32(Console.ReadLine());
@@ -32,8 +32,8 @@ public class AtividadesRepeticao
 
     public static void Atividade13()
     {
-        
-         Console.WriteLine("Informe o número da tabuada:");
+
+        Console.WriteLine("Informe o número da tabuada:");
 
         int numero = Convert.ToInt32(Console.ReadLine());
 
@@ -67,7 +67,7 @@ public class AtividadesRepeticao
 
         Console.WriteLine("Soma dos valores: " + soma);
         Console.WriteLine("Média dos valores: " + media);
-    
+
     }
 
 
@@ -100,7 +100,7 @@ public class AtividadesRepeticao
         Console.WriteLine("Quantidade de positivos: " + positivos);
         Console.WriteLine("Quantidade de negativos: " + negativos);
         Console.WriteLine("Quantidade de zeros: " + zeros);
-    
+
     }
 
 
@@ -125,7 +125,7 @@ public class AtividadesRepeticao
 
     public static void Atividade17()
     {
-      
+
         int nota;
 
         Console.WriteLine("Informe uma nota de 0 a 10:");
@@ -138,12 +138,12 @@ public class AtividadesRepeticao
         }
 
         Console.WriteLine("Nota registrada: " + nota);
-    
+
     }
 
 
     public static void Atividade18()
-    { 
+    {
         int quantidadeClientes;
         int tempoAtendimento;
         int tempoTotal = 0;
